@@ -1,0 +1,59 @@
+site_name: AAC UERJ — Documentação
+site_description: Guia do Frontend e da Segurança/Cibersegurança do projeto AAC UERJ
+site_url: https://example.com
+repo_name: aac-uerj/docs
+
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - scheme: default
+      primary: blue
+      accent: indigo
+  features:
+    - navigation.instant
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.details
+  - pymdownx.tabbed
+  - footnotes
+  - tables
+  - def_list
+  - attr_list
+
+plugins:
+  - search
+  - mermaid2
+
+nav:
+  - Início: index.md
+  - Frontend:
+      - Visão Geral: frontend/OVERVIEW.md
+      - Arquitetura: frontend/ARCHITECTURE.md
+      - Diagrama: frontend/DIAGRAM.md
+      - UI/UX: frontend/UI_GUIDELINES.md
+      - Estado: frontend/STATE_MANAGEMENT.md
+      - API (consumo): frontend/API_CONTRACT.md
+      - Testes: frontend/TESTING.md
+      - Acessibilidade: frontend/ACCESSIBILITY.md
+      - Performance: frontend/PERFORMANCE.md
+      - Deploy & CI: frontend/DEPLOY_CI.md
+  - Segurança & Cibersegurança:
+      - Visão Geral: security/OVERVIEW.md
+      - AuthN & AuthZ: security/AUTHN_AUTHZ.md
+      - Proteção de Dados: security/DATA_PROTECTION.md
+      - Modelo de Ameaças: security/THREAT_MODEL.md
+      - Codificação Segura: security/SECURE_CODING.md
+      - Vulnerabilidades: security/VULN_MANAGEMENT.md
+      - Incidentes: security/INCIDENT_RESPONSE.md
+      - Logs & Monitoramento: security/LOGGING_MONITORING.md
+      - Conformidade & Privacidade: security/COMPLIANCE_PRIVACY.md
